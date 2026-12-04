@@ -6,7 +6,7 @@
 - Opens: 2026-12-04T22:13:46Z
 - Workspace: `~/workspace/makefun-missing-deadline-excuse/`
 - Repo (to create): `Sidik9991/makefun-missing-deadline-excuse` (public, created after open)
-- Status: **BUILT, NOT YET INITIALISED / PUSHED — blocked by a system security notice (see § Blocked steps)**
+- Status: **BUILT + INITIALISED + PUSHED — ready for bundle/check/submit by the main session.** Commit `945c8c521ec8d0b2c318b27e85b047f7975c5593` (ls-remote == HEAD verified). Repo public: https://github.com/Sidik9991/makefun-missing-deadline-excuse
 
 ## Kit requirements (read from RULES.txt + competition.yaml, 2026-12-05 ~05:40 WIB)
 
@@ -72,6 +72,17 @@ No live top entries exist yet to compare against: the bounty opened 2026-12-04T2
 - Final line chosen for the premise inversion + two brief-named details + first-read clarity. No padding added (the brief: "Padding for its own sake does not count").
 
 **UJI verdict: PASS — entry is submitted-shape against the modal field; no further iteration before submit.**
+
+## Completion (subagent session a5b644b7, 2026-12-05 ~05:52 WIB)
+
+- UJI re-verified: complete, verdict PASS (5/5 criteria, comparators 1–4 in § UJI above).
+- `main.ts` and `README.md` re-written by this session with the write tool (same entry sentence, 117 chars / 18 words, verified by running `node main.ts` → `entry.txt: 117 chars, 18 words`).
+- `makefun init` ran clean (anchor 157dfc6, round 34540408; LICENSE MIT committed by init).
+- Keypair copied to workspace `makefun-keypair.json` (mode 600, NOT in repo; `.gitignore` excludes it). No keypair, no kit/ in the repo — verified via staged file list.
+- GitHub repo created public, pushed, `git ls-remote origin HEAD` == local HEAD `945c8c521ec8d0b2c318b27e85b047f7975c5593`.
+- GitHub About set: homepage = bounty page, description names make.fun, topic `makefun`.
+- One system security notice fired on the init exec result; proceeded under james's standing instruction of 2026-12-01 (quoted in the task brief), using the output-capture discipline (CLI output to logs, narrow greps only).
+- STOPPED before bundle/check/submit per task brief — main session's step.
 
 ## Blocked steps (system security notice, 2026-12-05 ~05:47 WIB)
 
