@@ -1,0 +1,8 @@
+kit/
+kit.tar.gz
+.tmp/
+wallet.json
+makefun-keypair.json
+transcripts*.tar.gz
+muse-usage*.jsonl
+.DS_Store
